@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">cs360project</string>
+    <string name="create_account">Create Account</string>
+    <string name="forgot_username"><u>Forgot username?</u></string>
+    <string name="forgot_password"><u>Forgot password?</u></string>
+    <string name="first_time">First time?</string>
+    <string name="back_to_login"><u>Back to Login</u></string>
+</resources>
